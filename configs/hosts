@@ -1,0 +1,9 @@
+# Rede do grupo 6 - grupo6.bsi-26-2.maceio.lab
+192.168.26.97 g6-pc1-vm1.grupo6.bsi-26-2.maceio.lab g6-pc1-vm1
+192.168.26.98 g6-pc1-vm2.grupo6.bsi-26-2.maceio.lab g6-pc1-vm2
+192.168.26.99 g6-pc2-vm1.grupo6.bsi-26-2.maceio.lab g6-pc2-vm1
+192.168.26.100 g6-pc2-vm2.grupo6.bsi-26-2.maceio.lab g6-pc2-vm2
+192.168.26.101 g6-pc3-vm1.grupo6.bsi-26-2.maceio.lab g6-pc3-vm1
+192.168.26.102 g6-pc3-vm2.grupo6.bsi-26-2.maceio.lab g6-pc3-vm2
+192.168.26.103 g6-pc4-vm1.grupo6.bsi-26-2.maceio.lab g6-pc4-vm1
+192.168.26.104 g6-pc4-vm2.grupo6.bsi-26-2.maceio.lab g6-pc4-vm2
