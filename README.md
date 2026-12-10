@@ -1,6 +1,6 @@
 l — Fundamentos de Redes de Computadores (BSI 2026.2)
 
-**Repositório:** `fnrc-2026.2-bsi-pf-grupo6`  
+**Repositório:** `https://github.com/LucasGabriellls/fnrc-2026.2-bsi-pf-grupo6`  
 **Instituição:** Instituto Federal de Alagoas (IFAL) — Campus Maceió  
 **Curso:** Bacharelado em Sistemas de Informação (BSI) — Turma `bsi-26-2`  
 **Professor:** Alaelson de Castro Jatobá Neto (`alaelson`)  
